@@ -1,4 +1,5 @@
 import discord
+import os
 from discord.ext import commands
 
 intents = discord.Intents.default()
@@ -19,3 +20,5 @@ async def loja(ctx):
     )
     embed.add_field(name="🛒 Catálogo", value="Em breve!", inline=False)
     await ctx.send(embed=embed)
+ 
+bot.run(os.getenv("DISCORD_TOKEN"))
